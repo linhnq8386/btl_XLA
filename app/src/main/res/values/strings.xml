@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BTLXLA</string>
+    <string name="brightness_label">Độ sáng</string>
+    <string name="smooth_label">Độ mịn</string>
+    <string name="select_image">Chọn ảnh</string>
+    <string name="original_image_description">Ảnh gốc</string>
+    <string name="processed_image_description">Ảnh đã xử lý</string>
+    <string name="reset_button">Đặt lại</string>
+</resources>
